@@ -1,0 +1,117 @@
+schema: 1
+name: sesamex-nx7-yolov5
+chip: NX-7100-D032-L
+bstnnx: bst_ai_tools 2.2.0-a2000l (BSTNNX FP16)
+bsnnrt: 0.13 (board libbsnnrt v1.5.7)
+precision: f16
+input:
+  size:
+  - 640
+  - 640
+  format: RGB
+  mean: 0
+  scale: 0.00390625
+task:
+  description: object detection (COCO, 80 classes)
+  chips:
+    a2000l:
+    - variant: yolov5s
+      fps_sampbench: 1054.95
+      files:
+        metadata.bin:
+          size: 358
+          sha256: f934578910ff4e9c1f7e3980e651944ed769e1d280becea04026286a9a96c31c
+        weight_0.bin:
+          size: 13946112
+          sha256: 1d607411bcf9aeff8504c04beea650d0b1b4c75972d39862eefa9acae507d9c5
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 116052
+          sha256: a6bbaf507655867a440d3bcf42e6df37e66950ccfe9ad6ab71f13a4b82caf10c
+        rvv_lib.bin:
+          size: 163840
+          sha256: db02e867125b66570177662a31db32a8e16bfbb000dd40602c531a21c1e15e3e
+      validation:
+        images: 100 (random, dataset test split)
+        min_cosine_similarity: '0.999990000'
+        max_mae: '0.01090400'
+        tensors_passed: 3/3
+        result: PASS
+        source: board package vs upstream ONNX FP32 (onnxruntime), 100-image set
+    - variant: yolov5m
+      fps_sampbench: 518.60
+      files:
+        metadata.bin:
+          size: 358
+          sha256: 0045f363968e26ab926699674b21556b1aa7919dcc561ca73167e1f26522ee64
+        weight_0.bin:
+          size: 40589792
+          sha256: 1d745f240ab7dd62511c471cd2c75a1a2b5e315b9f3c182c45ddb4478422a4d5
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 155688
+          sha256: 0bac6b671c84d0961c73e3732d3f3ce4643425d0419d8fbd1b221a9c2080aa01
+        rvv_lib.bin:
+          size: 163840
+          sha256: db02e867125b66570177662a31db32a8e16bfbb000dd40602c531a21c1e15e3e
+      validation:
+        images: 100 (random, dataset test split)
+        min_cosine_similarity: '0.999999000'
+        max_mae: '0.00480800'
+        tensors_passed: 3/3
+        result: PASS
+        source: board package vs upstream ONNX FP32 (onnxruntime), 100-image set
+    - variant: yolov5l
+      fps_sampbench: 272.97
+      files:
+        metadata.bin:
+          size: 358
+          sha256: 73ec76b46a3d115b7bb2c56b508d2f39e10b2b353c986ff36b0a22ed47fb4de4
+        weight_0.bin:
+          size: 88302080
+          sha256: bee40517de66bb1d5d13808b070eba2e97ae9f393764779e412029331cbd24d6
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 210092
+          sha256: 8b19d659897127c0557e71c9e47b86948eae7d22e13401df237f03bec078a019
+        rvv_lib.bin:
+          size: 163840
+          sha256: db02e867125b66570177662a31db32a8e16bfbb000dd40602c531a21c1e15e3e
+      validation:
+        images: 100 (random, dataset test split)
+        min_cosine_similarity: '0.999984000'
+        max_mae: '0.00921800'
+        tensors_passed: 3/3
+        result: PASS
+        source: board package vs upstream ONNX FP32 (onnxruntime), 100-image set
+    - variant: yolov5x
+      fps_sampbench: 143.23
+      files:
+        metadata.bin:
+          size: 358
+          sha256: f3ec230cd1601b730fc72a9be1fc5d95521a7b5949c88740425fa77c6ac506b0
+        weight_0.bin:
+          size: 166140512
+          sha256: f15ebc6f35bac894743b222ed41bd16a9b32bfa7b2e1f280062f52504aa9e844
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 249140
+          sha256: 422ba8aea1f8adce17e21fe3c1e990b5c345b07da5aa9ec78353d5d67454df22
+        rvv_lib.bin:
+          size: 163840
+          sha256: db02e867125b66570177662a31db32a8e16bfbb000dd40602c531a21c1e15e3e
+      validation:
+        images: 100 (random, dataset test split)
+        min_cosine_similarity: '0.999986000'
+        max_mae: '0.00986200'
+        tensors_passed: 3/3
+        result: PASS
+        source: board package vs upstream ONNX FP32 (onnxruntime), 100-image set

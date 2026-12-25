@@ -1,0 +1,18 @@
+# YOLOv5 conversion assets - upstream checkpoints and exported ONNX
+#
+# The checkpoints and ONNX files below ARE stored in Git so the repo is
+# self-contained: conversion -> compile -> board test can be reproduced from
+# this repository alone. Sizes and SHA256 are listed for verification
+# (checked by ../../tools/verify_assets.py). The ONNX can also be
+# regenerated from the checkpoints with the export script in this folder.
+#
+# file                     size  sha256
+# -----------------  ----------  ----------------------------------------------------------------
+pt/yolov5l.pt        93622629  2f603b7354c25454d1270663a14d8ddc1eea98e5eebc1d84ce0c6e3150fa155f
+pt/yolov5m.pt        42806829  61d933360ba5a7733a36764996c800287d973889d875227f5beedd2473a97a56
+pt/yolov5s.pt        14808437  8b3b748c1e592ddd8868022e8732fde20025197328490623cc16c6f24d0782ee
+pt/yolov5x.pt       174114333  9f27a794fa0308e2606f90565164571d6f0a0ba18a3ce2e5e5d323b71c157859
+onnx/yolov5l.onnx   186200975  5f2c3df5ffd16075a0009794cab708b5528b911a92e96651319278f24c1a4984
+onnx/yolov5m.onnx    84740901  aaf73c88af0a59e29fdc4b221a820640c1e8f854acded7febdf76f652a8cb285
+onnx/yolov5s.onnx    28941975  54c8a9ed1efdaee11033936d242acf015f097b13dabb50370a2937820dc4f1a5
+onnx/yolov5x.onnx   346900013  945c80f747c2b6f20e874fc98d53dd457ce87e0ebef87697cd0506cb427a3197
