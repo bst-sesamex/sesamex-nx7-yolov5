@@ -5,7 +5,7 @@
 | item | value |
 |---|---|
 | task | object detection, `yolov5s`, `yolov5m`, `yolov5l`, `yolov5x` (v7.0 weights) |
-| chip | NX-7100-D032-L EVB S 32G |
+| chip | NX-7100-D032-M EVB S 32G |
 | precision | FP16 (BSTNNX `f16`) |
 | input | 640x640 RGB (letterbox), batch 1 |
 | metric | FPS, pure inference, submit+wait included, pre/post-processing excluded |
@@ -15,7 +15,7 @@
 
 ## Measured FPS
 
-Retested on the NX-7100-D032-L board with `bsnn-sampbench -l 1000 -p 4` (pure inference):
+Retested on the NX-7100-D032-M board with `bsnn-sampbench -l 1000 -p 4` (pure inference):
 
 | model | FPS |
 |---|---:|

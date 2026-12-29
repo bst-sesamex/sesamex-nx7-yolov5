@@ -2,7 +2,7 @@
 
 # sesamex-nx7-yolov5
 
-YOLOv5 object detection for BST **NX-7100-D032-L** — yolov5{s,m,l,x} (v7.0 official weights), 4 BSTNNX FP16 packages, verified on board (C++ & Python demo).
+YOLOv5 object detection for BST **NX-7100-D032-M** — yolov5{s,m,l,x} (v7.0 official weights), 4 BSTNNX FP16 packages, verified on board (C++ & Python demo).
 
 - **Purpose**: Locate and classify 80 COCO object classes in a single image, output axis-aligned boxes + class + confidence.
 - **Upstream**: Ultralytics YOLOv5 v7.0 (AGPL-3.0)
@@ -25,7 +25,7 @@ Classes: 80 (COCO). Raw three-head export — sigmoid / anchor decode / NMS all 
 
 ## Supported models & on-board FPS
 
-> Conditions: NX-7100-D032-L, pure inference, batch 1; `bsnn-sampbench -l 1000 -p 4`, three runs per model averaged.
+> Conditions: NX-7100-D032-M, pure inference, batch 1; `bsnn-sampbench -l 1000 -p 4`, three runs per model averaged.
 
 | model | FPS |
 |---|---:|
@@ -86,7 +86,7 @@ Compile flags: `bst_run -m=<onnx> -it=f16 -t=A2000L -sr -ss --no-color`.
 
 ## On-board test
 
-> Environment: NX-7100-D032-L, Ubuntu 24.04 aarch64.
+> Environment: NX-7100-D032-M, Ubuntu 24.04 aarch64.
 
 ```bash
 # C++
@@ -104,7 +104,7 @@ python3 pybsnn_demo.py -i ../../test_data/bus.jpg -m ../../model/a2000l/yolov5s 
 
 ## Visual example
 
-Input `test_data/bus.jpg`, model `yolov5s`, measured on-board NX-7100-D032-L output
+Input `test_data/bus.jpg`, model `yolov5s`, measured on-board NX-7100-D032-M output
 (bus 0.76 + 4x person, C++/Python agree):
 
 | | file |

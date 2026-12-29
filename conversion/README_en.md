@@ -2,7 +2,7 @@
 
 # conversion — Model compilation
 
-> Pipeline: v7.0 official .pt to raw-three-head ONNX, then BSTNNX FP16 compile via the docker toolchain, target chip **NX-7100-D032-L**.
+> Pipeline: v7.0 official .pt to raw-three-head ONNX, then BSTNNX FP16 compile via the docker toolchain, target chip **NX-7100-D032-M**.
 
 ```
 .pt --export_onnx_yolov5.py--> .onnx --compile.sh (docker bst_run)--> model/a2000l/<variant>/

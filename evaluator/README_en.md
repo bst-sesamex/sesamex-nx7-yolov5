@@ -25,7 +25,7 @@ FP32 reference, per tensor (the three raw heads scored individually).
 | `yolov5l` | 3/3 | 0.999984 | 0.009218 | PASS |
 | `yolov5x` | 3/3 | 0.999986 | 0.009862 | PASS |
 
-> Conditions: NX-7100-D032-L, 100 random COCO val2017 images (seed 0).
+> Conditions: NX-7100-D032-M, 100 random COCO val2017 images (seed 0).
 
 ## Usage
 

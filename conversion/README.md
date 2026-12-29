@@ -2,7 +2,7 @@
 
 # conversion — 模型编译
 
-> 流程：v7.0 官方 .pt 导出 raw 三头 ONNX，再经 docker 工具链编译为 BSTNNX FP16，目标芯片 **NX-7100-D032-L**。
+> 流程：v7.0 官方 .pt 导出 raw 三头 ONNX，再经 docker 工具链编译为 BSTNNX FP16，目标芯片 **NX-7100-D032-M**。
 
 ```
 .pt --export_onnx_yolov5.py--> .onnx --compile.sh (docker bst_run)--> model/a2000l/<variant>/

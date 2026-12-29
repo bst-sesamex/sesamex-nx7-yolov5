@@ -2,7 +2,7 @@
 
 # benchmarks — On-board FPS
 
-> YOLOv5 object detection FPS measured on NX-7100-D032-L.
+> YOLOv5 object detection FPS measured on NX-7100-D032-M.
 
 ## Measured FPS
 

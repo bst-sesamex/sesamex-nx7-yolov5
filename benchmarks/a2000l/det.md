@@ -5,7 +5,7 @@
 | 项目 | 值 |
 |---|---|
 | 任务 | 目标检测，`yolov5s`, `yolov5m`, `yolov5l`, `yolov5x`（v7.0 权重） |
-| 芯片 | NX-7100-D032-L EVB S 32G |
+| 芯片 | NX-7100-D032-M EVB S 32G |
 | 精度 | FP16（BSTNNX `f16`） |
 | 输入 | 640×640 RGB（letterbox），batch 1 |
 | 指标 | FPS，纯推理，含提交与等待，不含前后处理 |
@@ -15,7 +15,7 @@
 
 ## 实测 FPS
 
-NX-7100-D032-L 板端复测结果（`bsnn-sampbench -l 1000 -p 4`，纯推理）：
+NX-7100-D032-M 板端复测结果（`bsnn-sampbench -l 1000 -p 4`，纯推理）：
 
 | 模型 | FPS |
 |---|---:|
